@@ -1,6 +1,6 @@
 import Phaser from 'phaser';
 export default class DiverController {
-  constructor(scene, diver, speed = 450) {
+  constructor(scene, diver, speed = 400) {
     this.scene = scene;
     this.diver = diver;
     this.speed = speed;

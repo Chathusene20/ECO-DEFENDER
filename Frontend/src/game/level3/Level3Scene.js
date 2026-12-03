@@ -67,7 +67,7 @@ export default class Level3Scene extends Phaser.Scene {
     this.diverController = new DiverController(
       this,
       this.diver,
-      450
+      400
     );
 
     this.cameras.main.setBounds(

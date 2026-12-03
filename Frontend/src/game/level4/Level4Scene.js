@@ -530,7 +530,7 @@ export default class Level4Scene extends Phaser.Scene {
 
 
   updateDeepSeaDescent(delta) {
-    const horizontalSpeed = 400;
+    const horizontalSpeed = 350;
     const elapsedSeconds = Math.min(delta, 50) / 1000;
 
     if (this.cursors.left.isDown || this.keys.A.isDown) {
@@ -547,7 +547,7 @@ export default class Level4Scene extends Phaser.Scene {
       this.scale.width - 50
     );
 
-    const descentSpeed = 75;
+    const descentSpeed = 60;
     this.diver.y += descentSpeed * elapsedSeconds;
 
     const descentDistance = Math.max(

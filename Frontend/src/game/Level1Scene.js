@@ -587,7 +587,7 @@ export default class Level1Scene extends Phaser.Scene {
   update(time, delta) {
     if (this.gameFinished) return;
 
-    const speed = 450;
+    const speed = 400;
     const movement = speed * (delta / 1000);
 
     let dx = 0;
