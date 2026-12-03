@@ -1,0 +1,86 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#62d9ff"/>
+      <stop offset="50%" stop-color="#087bc1"/>
+      <stop offset="100%" stop-color="#06345f"/>
+    </linearGradient>
+    <linearGradient id="tank" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff0a0"/>
+      <stop offset="45%" stop-color="#ffbd35"/>
+      <stop offset="100%" stop-color="#d87513"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eaffff"/>
+      <stop offset="50%" stop-color="#40c9ee"/>
+      <stop offset="100%" stop-color="#0879a9"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Soft shadow -->
+  <ellipse cx="120" cy="202" rx="65" ry="9" fill="#001d39" opacity=".3" filter="url(#shadow)"/>
+
+  <!-- Oxygen tank -->
+  <rect x="151" y="68" width="35" height="91" rx="13" fill="url(#tank)" stroke="#9b5515" stroke-width="3"/>
+  <rect x="157" y="59" width="23" height="13" rx="4" fill="#dcecf2" stroke="#52798b" stroke-width="2"/>
+  <path d="M160 83 Q169 75 177 84 L177 142 Q169 150 160 142Z" fill="#fff0b1" opacity=".35"/>
+
+  <!-- Backpack -->
+  <path d="M145 91 Q137 88 134 102 L136 158 Q143 168 155 158 L157 99Z" fill="#063d67" stroke="#062a4b" stroke-width="3"/>
+
+  <!-- Body -->
+  <path d="M91 104 Q109 92 135 107 L151 146 L137 177 Q112 189 89 170 L77 139Z" fill="url(#suit)" stroke="#07345d" stroke-width="4"/>
+
+  <!-- Shoulder highlights -->
+  <path d="M94 111 Q111 99 127 111 L117 130 L92 128Z" fill="#9deaff" opacity=".65"/>
+
+  <!-- Neck -->
+  <rect x="103" y="91" width="28" height="21" rx="8" fill="#f0b98d"/>
+
+  <!-- Head -->
+  <circle cx="115" cy="70" r="31" fill="#f2c39d" stroke="#a86d4e" stroke-width="3"/>
+
+  <!-- Hair -->
+  <path d="M85 70 Q79 32 111 31 Q145 28 147 64 L137 55 Q124 43 104 49 L91 66Z" fill="#25354d"/>
+
+  <!-- Diving mask -->
+  <rect x="85" y="52" width="62" height="36" rx="13" fill="#12364e" stroke="#d5faff" stroke-width="4"/>
+  <rect x="91" y="57" width="50" height="25" rx="9" fill="url(#glass)"/>
+  <path d="M98 61 L119 59 L105 76Z" fill="#ffffff" opacity=".55"/>
+  <circle cx="114" cy="70" r="4" fill="#062a45"/>
+
+  <!-- Regulator -->
+  <path d="M114 88 Q120 100 133 91" fill="none" stroke="#d9f7ff" stroke-width="5" stroke-linecap="round"/>
+  <rect x="130" y="87" width="11" height="9" rx="4" fill="#263d4c"/>
+
+  <!-- Left arm -->
+  <path d="M91 113 Q72 116 66 137 L49 151 Q43 159 51 166 Q59 172 67 162 L91 148Z" fill="url(#suit)" stroke="#07345d" stroke-width="4"/>
+
+  <!-- Right arm -->
+  <path d="M137 113 Q157 112 166 131 L185 143 Q193 150 186 158 Q179 165 170 157 L143 143Z" fill="url(#suit)" stroke="#07345d" stroke-width="4"/>
+
+  <!-- Gloves -->
+  <path d="M46 151 Q38 153 39 163 Q44 174 55 169 L65 161Z" fill="#ffb44c" stroke="#9b5515" stroke-width="3"/>
+  <path d="M181 143 Q194 141 199 151 Q198 164 185 164 L174 155Z" fill="#ffb44c" stroke="#9b5515" stroke-width="3"/>
+
+  <!-- Legs -->
+  <path d="M96 166 L88 190 L68 198 Q59 203 65 211 Q72 217 82 210 L111 203 L119 174Z" fill="url(#suit)" stroke="#07345d" stroke-width="4"/>
+  <path d="M124 174 L138 194 L158 198 Q169 203 163 212 Q155 218 146 211 L119 207 L109 183Z" fill="url(#suit)" stroke="#07345d" stroke-width="4"/>
+
+  <!-- Fins -->
+  <path d="M65 197 Q42 190 27 199 Q24 211 46 218 L73 210Z" fill="#ff8c39" stroke="#a9471c" stroke-width="3"/>
+  <path d="M156 197 Q178 187 196 197 Q204 208 183 218 L155 210Z" fill="#ff8c39" stroke="#a9471c" stroke-width="3"/>
+
+  <!-- Suit details -->
+  <path d="M104 137 L127 137 L127 157 L104 157Z" fill="#073b61" stroke="#a6eaff" stroke-width="2"/>
+  <circle cx="116" cy="147" r="4" fill="#ffd45c"/>
+  <path d="M91 172 L132 172" stroke="#a6eaff" stroke-width="3" opacity=".6"/>
+
+  <!-- Bubbles -->
+  <circle cx="202" cy="45" r="5" fill="none" stroke="#a7f4ff" stroke-width="2"/>
+  <circle cx="216" cy="28" r="3" fill="none" stroke="#a7f4ff" stroke-width="2"/>
+</svg>
