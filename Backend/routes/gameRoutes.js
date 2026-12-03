@@ -10,10 +10,10 @@ import { requireAuth } from '../middleware/requireAuth.js';
 
 const router = express.Router();
 
-// Complete a level (login required)
+// Complete a level 
 router.post('/complete-level', requireAuth, completeLevel);
 
-// Reset current game progress (login required)
+// Reset current game progress 
 router.post('/reset-progress', requireAuth, resetGameProgress);
 
 export default router;
